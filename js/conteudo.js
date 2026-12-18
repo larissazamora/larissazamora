@@ -100,5 +100,6 @@ window.CONTEUDO = {
     { legenda: 'Pizza sem culpa',            tag: 'Gastronomia',  img: 'img/lifestyle/zero-pizza.jpg', foco: '50% 50%', link: '' },
     { legenda: 'Noite de neve',              tag: 'Viagens',      img: 'img/lifestyle/neve.jpg',       foco: '50% 65%', link: '' },
     { legenda: 'Skincare de todo dia',       tag: 'Rotina',       img: 'img/lifestyle/nivea.jpg',      foco: '50% 50%', link: '' },
+    { legenda: 'Foto de produto para a Óticas Prevent', tag: 'Fotografia', img: 'img/lifestyle/oticas-prevent.jpg', foco: '50% 50%', link: '' },
   ],
 };
