@@ -871,13 +871,6 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 .process .btn-light:hover { background: var(--navy-2); }
 .process-note { border-top-color: var(--line); color: var(--marrom); opacity: .85; }
 
-/* contato: fundo bege (o amarelinho fica só nos detalhes) */
-.contact { background: var(--bege); }
-.title.on-dark em { background: linear-gradient(transparent 62%, var(--amarelo) 62%, var(--amarelo) 90%, transparent 90%); }
-.social-card { background: rgba(248, 245, 182, .55); border-color: rgba(111, 74, 55, .14); }
-.social-card:hover { background: var(--amarelo); }
-.wa-form { background: var(--paper); border: 1px solid var(--line); }
-
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
