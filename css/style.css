@@ -855,6 +855,22 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 .service:hover p { color: rgba(248, 245, 182, .82); }
 .service:hover .s-icon { background: var(--amarelo); color: var(--marrom); }
 
+/* linha de prazo no fim do "Como funciona" */
+.process-note {
+  margin: 30px 0 0; padding-top: 18px; border-top: 1px solid rgba(248, 245, 182, .25);
+  font-size: .95rem; color: rgba(248, 245, 182, .9);
+}
+
+/* "Como funciona" claro: fundo bege, tudo em marrom */
+.process { background: var(--bege); color: var(--marrom); border: 1px solid var(--line); box-shadow: none; }
+.process h3, .step h4, .step-n { color: var(--marrom); }
+.process h3 em { color: var(--caramel); background: linear-gradient(transparent 62%, var(--amarelo) 62%, var(--amarelo) 90%, transparent 90%); }
+.step { border-top-color: var(--line); }
+.step p { color: var(--marrom); opacity: .85; }
+.process .btn-light { background: var(--marrom); color: var(--amarelo); }
+.process .btn-light:hover { background: var(--navy-2); }
+.process-note { border-top-color: var(--line); color: var(--marrom); opacity: .85; }
+
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

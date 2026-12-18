@@ -96,8 +96,8 @@ window.CONTEUDO = {
   */
   lifestyle: [
     { legenda: 'Recebidos que fazem o dia',  tag: 'Beleza',       img: 'img/lifestyle/pantene.jpg',    foco: '50% 75%', link: '' },
-    { legenda: 'Pizza sem culpa',            tag: 'Gastronomia',  img: 'img/lifestyle/zero-pizza.jpg', foco: '50% 50%', link: '' },
     { legenda: 'Movimento e equilíbrio',     tag: 'Rotina',       img: 'img/lifestyle/pilates.jpg',    foco: '50% 55%', link: '' },
+    { legenda: 'Pizza sem culpa',            tag: 'Gastronomia',  img: 'img/lifestyle/zero-pizza.jpg', foco: '50% 50%', link: '' },
     { legenda: 'Noite de neve',              tag: 'Viagens',      img: 'img/lifestyle/neve.jpg',       foco: '50% 65%', link: '' },
     { legenda: 'Skincare de todo dia',       tag: 'Rotina',       img: 'img/lifestyle/nivea.jpg',      foco: '50% 50%', link: '' },
   ],
