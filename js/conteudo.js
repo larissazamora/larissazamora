@@ -22,6 +22,7 @@ window.CONTEUDO = {
     instagram: 'https://www.instagram.com/larissazamora/',
     tiktok: 'https://www.tiktok.com/@laari.lz',
     linkedin: 'https://br.linkedin.com/in/larissazamora',
+    linktree: 'https://linktr.ee/larissazamora',
   },
 
   // Foto principal do topo (vertical). Ex.: 'img/larissa.jpg'
@@ -82,9 +83,9 @@ window.CONTEUDO = {
   /* ---------- Cupons ----------
      valor + sufixo aparecem no canhoto do cupom (ex.: '10%' + 'off').
   */
-  cupons: [
-    { empresa: 'Ótica',          categoria: 'Óculos',    valor: '15%', sufixo: 'off',         detalhe: '15% de desconto em todo o site.', codigo: 'INFLUENCER15', link: '' },
-  ],
+  // Seção de cupons desativada: os cupons ficam no Linktree (botão "Meus links e cupons" no contato).
+  // Para voltar a mostrar, adicione itens nesta lista.
+  cupons: [],
 
   /* ---------- Lifestyle ----------
      img:  foto na pasta img/. Ex.: 'img/viagem-praia.jpg'

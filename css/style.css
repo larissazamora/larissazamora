@@ -9,7 +9,7 @@
   --azul: #C4FBFE;
   --marrom: #6F4A37;
   --bege: #EDE5D8;
-  --marinho: #22324D;           /* azul-marinho de destaque (substitui o azul-claro) */
+  --marinho: var(--marrom);     /* blocos e etiquetas de destaque: marrom com texto amarelinho */
 
   /* Tons de apoio derivados da paleta (fundos claros, textos e hover) */
   --navy: var(--marrom);        /* cor de destaque principal (botões, títulos, seções escuras) */
@@ -828,6 +828,32 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 }
 .brand-more em { font-style: italic; color: var(--caramel); }
 .platforms { margin-top: 14px; }
+
+/* contato: WhatsApp + botão do Linktree lado a lado */
+.contact-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-links { padding: 17px 26px; font-size: 16px; border-color: var(--marrom); color: var(--marrom); background: transparent; }
+.btn-links:hover { background: var(--marrom); color: var(--bege); transform: translateY(-2px); }
+
+/* =========================================================
+   Ajuste 3: o que era azul-marinho agora é marrom com texto amarelinho;
+   azul-claro volta só nos fundinhos dos ícones
+   ========================================================= */
+.process { color: var(--amarelo); }
+.process h3, .step h4 { color: var(--amarelo); }
+.process h3 em { color: var(--bege); }
+.step { border-top-color: rgba(248, 245, 182, .25); }
+.step p { color: rgba(248, 245, 182, .82); }
+.process .btn-light { background: var(--amarelo); color: var(--marrom); }
+
+.vc-tag { color: var(--amarelo); }
+.badge { color: var(--amarelo); }
+.float-chip.two { color: var(--amarelo); }
+.sc-icon { color: var(--amarelo); }
+
+.p-icon, .s-icon { background: var(--azul); color: var(--marrom); }
+.service:hover { color: var(--amarelo); }
+.service:hover p { color: rgba(248, 245, 182, .82); }
+.service:hover .s-icon { background: var(--amarelo); color: var(--marrom); }
 
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
