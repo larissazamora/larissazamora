@@ -39,6 +39,7 @@ window.CONTEUDO = {
   marcas: [
     { nome: 'NIVEA',          tag: 'Parceria paga',                 cor: '#0033A0', estilo: 'caps', logo: 'img/logos/nivea.png', logoTamanho: 70 },
     { nome: 'Óticas Prevent', tag: 'Parceria · óculos',             cor: '#2D8A80', estilo: 'display', logo: 'img/logos/oticas-prevent.png', logoTamanho: 72 },
+    { nome: 'Pantene',        tag: 'Recebido · MIS',                cor: 'cream',   estilo: 'display', logo: 'img/logos/pantene.png', logoTamanho: 70 },
 
     // Guardados para depois. Para voltar a mostrar um adesivo, apague as // do começo da linha.
     // { nome: 'Permita',        tag: 'Campanha UGC · MIS',            cor: 'navy',    estilo: 'serif' },
@@ -58,19 +59,16 @@ window.CONTEUDO = {
      link:   endereço do post no Instagram/TikTok (usado quando não houver src)
   */
   videos: [
-    { marca: 'Óticas Prevent', titulo: 'Experiência na loja',          tipo: 'Parceria',    categoria: 'produtos',     src: 'videos/oticas-prevent.mp4', capa: 'videos/oticas-prevent.jpg', link: '' },
-    { marca: 'Plataforma Creators Ads', titulo: 'Conteúdo por convite', tipo: 'Divulgação', categoria: 'ugc',          src: 'videos/creators-ads.mp4', capa: 'videos/creators-ads.jpg', link: '' },
-    { marca: 'Putz Ki Fome',   titulo: 'Gastronomia',                  tipo: 'Parceria',    categoria: 'experiencias', src: 'videos/putz-ki-fome.mp4', capa: 'videos/putz-ki-fome.jpg', link: '' },
+    { marca: 'Pantene',        titulo: 'Permuta · Campanha via MIS',   tipo: 'Recebido',    categoria: 'produtos',     src: 'videos/pantene.mp4', capa: 'videos/pantene.jpg', link: '' },
     { marca: 'NIVEA Facial Vitamina C 7 em 1', titulo: 'Campanha intermediada pela Creators Ads e Beiersdorf', tipo: 'Publi', categoria: 'ugc', src: 'videos/nivea-vitamina-c.mp4', capa: 'videos/nivea-vitamina-c.jpg', link: '' },
+    { marca: 'Plataforma Creators Ads', titulo: 'Conteúdo por convite', tipo: 'Divulgação', categoria: 'ugc',          src: 'videos/creators-ads.mp4', capa: 'videos/creators-ads.jpg', link: '' },
+    { marca: 'Óticas Prevent', titulo: 'Experiência na loja',          tipo: 'Parceria',    categoria: 'produtos',     src: 'videos/oticas-prevent.mp4', capa: 'videos/oticas-prevent.jpg', link: '' },
+    { marca: 'Putz Ki Fome',   titulo: 'Gastronomia',                  tipo: 'Parceria',    categoria: 'experiencias', src: 'videos/putz-ki-fome.mp4', capa: 'videos/putz-ki-fome.jpg', link: '' },
     { marca: 'Zero Pizza / Pizzaria Artesanal', titulo: 'Gastronomia',     tipo: 'Parceria',    categoria: 'experiencias', src: 'videos/zero-pizza.mp4', capa: 'videos/zero-pizza.jpg', link: '' },
     { marca: 'Óticas Prevent', titulo: 'Óculos solares e de grau',     tipo: 'Unboxing',    categoria: 'produtos',     src: 'videos/oticas-prevent-unboxing.mp4', capa: 'videos/oticas-prevent-unboxing.jpg', link: '' },
-    { marca: 'Permita',        titulo: 'Campanha via MIS',             tipo: 'UGC',         categoria: 'ugc',          src: '', capa: '', link: '' },
-    { marca: 'Pizzaria',       titulo: 'Noite de pizza',               tipo: 'Experiência', categoria: 'experiencias', src: '', capa: '', link: '' },
-    { marca: 'Studio Pilates', titulo: 'Minha aula de pilates',        tipo: 'Experiência', categoria: 'experiencias', src: '', capa: '', link: '' },
-    { marca: 'Lanchonete',     titulo: 'O lanche mais pedido',         tipo: 'Experiência', categoria: 'experiencias', src: '', capa: '', link: '' },
-    { marca: 'Acessórios',     titulo: 'Recebidos do mês',             tipo: 'Publi',       categoria: 'produtos',     src: '', capa: '', link: '' },
-    { marca: 'Viagens',        titulo: 'Diário de viagem',             tipo: 'Lifestyle',   categoria: 'lifestyle',    src: '', capa: '', link: '' },
-    { marca: 'Humor',          titulo: 'Situações do dia a dia',       tipo: 'Humor',       categoria: 'lifestyle',    src: '', capa: '', link: '' },
+    { marca: 'Flow Fisioterapia e Pilates', titulo: 'Rotina e bem-estar', tipo: 'Vlog',   categoria: 'lifestyle',    src: 'videos/flow-pilates.mp4', capa: 'videos/flow-pilates.jpg', link: '' },
+    { marca: 'NIVEA Facial Vitamina C 7 em 1', titulo: 'Campanha intermediada pela Creators Ads e Beiersdorf', tipo: 'Publi', categoria: 'ugc', src: 'videos/nivea-vitamina-c-2.mp4', capa: 'videos/nivea-vitamina-c-2.jpg', link: '' },
+    { marca: 'Lurya Imports',  titulo: 'Perfumaria',                   tipo: 'Unboxing',    categoria: 'produtos',     src: 'videos/lurya-imports.mp4', capa: 'videos/lurya-imports.jpg', link: '' },
   ],
 
   /* ---------- Feedbacks (prints) ----------
