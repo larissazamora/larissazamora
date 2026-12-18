@@ -276,7 +276,7 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 
 /* ---------- Faixa animada ---------- */
 .marquee { overflow: hidden; background: var(--navy); color: var(--cream); padding-block: clamp(14px, 2vw, 22px); }
-.marquee-track { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee-track { display: flex; width: max-content; animation: marquee 74s linear infinite; }
 .marquee-group { display: flex; align-items: center; }
 .marquee-group span { padding-inline: clamp(16px, 2.4vw, 30px); font-family: var(--f-display); font-size: clamp(1.5rem, 3.6vw, 2.5rem); line-height: 1.1; white-space: nowrap; }
 .marquee-group span:nth-of-type(even) { font-style: italic; color: var(--sand); }
@@ -820,6 +820,14 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 .pic { aspect-ratio: 2 / 3; }
 .pic .pic-foto { object-fit: cover; }
 .polaroid { flex-basis: clamp(230px, 64vw, 300px); }
+
+/* frase abaixo dos adesivos (no lugar da contagem de marcas) */
+.brand-more {
+  max-width: 30ch; margin: clamp(44px, 6vw, 64px) auto 0; text-align: center; text-wrap: balance;
+  font-family: var(--f-display); font-size: clamp(1.6rem, 3.4vw, 2.3rem); line-height: 1.15; color: var(--marrom);
+}
+.brand-more em { font-style: italic; color: var(--caramel); }
+.platforms { margin-top: 14px; }
 
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
