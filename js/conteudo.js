@@ -68,7 +68,7 @@ window.CONTEUDO = {
     { marca: 'Óticas Prevent', titulo: 'Óculos solares e de grau',     tipo: 'Unboxing',    categoria: 'produtos',     src: 'videos/oticas-prevent-unboxing.mp4', capa: 'videos/oticas-prevent-unboxing.jpg', link: '' },
     { marca: 'Flow Fisioterapia e Pilates', titulo: 'Rotina e bem-estar', tipo: 'Vlog',   categoria: 'lifestyle',    src: 'videos/flow-pilates.mp4', capa: 'videos/flow-pilates.jpg', link: '' },
     { marca: 'NIVEA Facial Vitamina C 7 em 1', titulo: 'Campanha intermediada pela Creators Ads e Beiersdorf', tipo: 'Publi', categoria: 'ugc', src: 'videos/nivea-vitamina-c-2.mp4', capa: 'videos/nivea-vitamina-c-2.jpg', link: '' },
-    { marca: 'Lurya Imports',  titulo: 'Perfumaria',                   tipo: 'Unboxing',    categoria: 'produtos',     src: 'videos/lurya-imports.mp4', capa: 'videos/lurya-imports.jpg', link: '' },
+    { marca: 'Lurya Imports',  titulo: 'Perfumaria',                   tipo: 'ASMR · Unboxing',    categoria: 'produtos',     src: 'videos/lurya-imports.mp4', capa: 'videos/lurya-imports.jpg', link: '' },
   ],
 
   /* ---------- Feedbacks (prints) ----------
@@ -76,35 +76,28 @@ window.CONTEUDO = {
   */
   feedbacks: [
     { marca: 'Óticas Prevent', img: 'prints/oticas-prevent-1.jpg' },
-    { marca: 'Permita',        img: '' },
-    { marca: 'Pizzaria',       img: '' },
-    { marca: 'Studio Pilates', img: '' },
-    { marca: 'Marca parceira', img: '' },
-    { marca: 'Acessórios',     img: '' },
+    { marca: 'Zero Pizza',     img: 'prints/zero-pizza-1.jpg' },
   ],
 
   /* ---------- Cupons ----------
      valor + sufixo aparecem no canhoto do cupom (ex.: '10%' + 'off').
-     Os cupons abaixo são EXEMPLOS: troque pelos códigos reais.
   */
   cupons: [
-    { empresa: 'Ótica',          categoria: 'Óculos',    valor: '10%', sufixo: 'off',         detalhe: '10% de desconto em armações e óculos de sol.', codigo: 'LARI10',      link: '' },
-    { empresa: 'Acessórios',     categoria: 'Moda',      valor: '15%', sufixo: 'off',         detalhe: '15% de desconto em todo o site.',              codigo: 'LARISSA15',   link: '' },
-    { empresa: 'Studio Pilates', categoria: 'Bem-estar', valor: '1ª',  sufixo: 'aula grátis', detalhe: 'Aula experimental grátis para novos alunos.',  codigo: 'LARIPILATES', link: '' },
+    { empresa: 'Ótica',          categoria: 'Óculos',    valor: '15%', sufixo: 'off',         detalhe: '15% de desconto em todo o site.', codigo: 'INFLUENCER15', link: '' },
   ],
 
   /* ---------- Lifestyle ----------
      img:  foto na pasta img/. Ex.: 'img/viagem-praia.jpg'
+     foco: parte da foto que fica no centro da moldura (horizontal vertical). Ex.: '50% 30%' sobe a foto
      cena: ilustração provisória enquanto não há foto:
            praia | serra | cidade | cafe | bemestar | humor
      link: opcional, abre um post ao clicar
   */
   lifestyle: [
-    { legenda: 'Fim de tarde perfeito', tag: 'Viagens',    cena: 'praia',    img: '', link: '' },
-    { legenda: 'Respirando ar puro',    tag: 'Viagens',    cena: 'serra',    img: '', link: '' },
-    { legenda: 'Explorando a cidade',   tag: 'Passeios',   cena: 'cidade',   img: '', link: '' },
-    { legenda: 'Café com calma',        tag: 'Rotina',     cena: 'cafe',     img: '', link: '' },
-    { legenda: 'Corpo e mente em dia',  tag: 'Bem-estar',  cena: 'bemestar', img: '', link: '' },
-    { legenda: 'Rindo de mim mesma',    tag: 'Humor',      cena: 'humor',    img: '', link: '' },
+    { legenda: 'Recebidos que fazem o dia',  tag: 'Beleza',       img: 'img/lifestyle/pantene.jpg',    foco: '50% 75%', link: '' },
+    { legenda: 'Pizza sem culpa',            tag: 'Gastronomia',  img: 'img/lifestyle/zero-pizza.jpg', foco: '50% 50%', link: '' },
+    { legenda: 'Movimento e equilíbrio',     tag: 'Rotina',       img: 'img/lifestyle/pilates.jpg',    foco: '50% 55%', link: '' },
+    { legenda: 'Noite de neve',              tag: 'Viagens',      img: 'img/lifestyle/neve.jpg',       foco: '50% 65%', link: '' },
+    { legenda: 'Skincare de todo dia',       tag: 'Rotina',       img: 'img/lifestyle/nivea.jpg',      foco: '50% 50%', link: '' },
   ],
 };

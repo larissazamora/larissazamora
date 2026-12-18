@@ -44,9 +44,9 @@
 
   /* ---------- Marcas (adesivos) ---------- */
   var CORES = {
-    navy: ['#1B2A41', '#F6F0E6'], caramel: ['#B07F4F', '#FFFCF6'], cream: ['#FFFCF6', '#1B2A41'],
-    brown: ['#7A5236', '#F6F0E6'], sand: ['#D9C3A3', '#4A3326'], dusty: ['#A3B5C6', '#1B2A41'],
-    cocoa: ['#4A3326', '#ECE1D0'], blue: ['#2A3F5F', '#ECE1D0']
+    navy: ['#6F4A37', '#F6F0E6'], caramel: ['#B07F4F', '#FFFCF6'], cream: ['#F7F2EA', '#6F4A37'],
+    brown: ['#7A5236', '#F6F0E6'], sand: ['#D9C3A3', '#4A3326'], dusty: ['#A3B5C6', '#6F4A37'],
+    cocoa: ['#4A3326', '#ECE1D0'], blue: ['#8C6A55', '#ECE1D0']
   };
   // tamanho máximo da letra e largura média de cada estilo (para o nome caber no adesivo)
   var ESTILOS = { serif: [22, .42], caps: [13, .74], sans: [17, .56], script: [24, .40], display: [17, .58] };
@@ -99,8 +99,8 @@
 
   /* ---------- Vídeos ---------- */
   var GRADS = [
-    ['#1B2A41', '#3E5677'], ['#B07F4F', '#7A5236'], ['#A3B5C6', '#2A3F5F'], ['#4A3326', '#B07F4F'],
-    ['#2A3F5F', '#A3B5C6'], ['#7A5236', '#D9C3A3'], ['#3E5677', '#B07F4F'], ['#B07F4F', '#1B2A41'], ['#4A3326', '#2A3F5F']
+    ['#6F4A37', '#9C7660'], ['#B07F4F', '#7A5236'], ['#A3B5C6', '#8C6A55'], ['#4A3326', '#B07F4F'],
+    ['#8C6A55', '#A3B5C6'], ['#7A5236', '#D9C3A3'], ['#9C7660', '#B07F4F'], ['#B07F4F', '#6F4A37'], ['#4A3326', '#8C6A55']
   ];
 
   function renderVideos() {
@@ -224,12 +224,12 @@
         '<path d="M0 125v-14c25-6 60-8 100 0v14z" fill="#3E5450"/></svg>';
     },
     cidade: function (id) {
-      return '<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2A41"/><stop offset="1" stop-color="#6F7F98"/></linearGradient></defs>' +
+      return '<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F4A37"/><stop offset="1" stop-color="#A88A75"/></linearGradient></defs>' +
         '<rect width="100" height="125" fill="url(#' + id + ')"/><circle cx="76" cy="26" r="7" fill="#F3E3C7"/>' +
-        '<path d="M0 125V82h12V68h10v14h8V56h16v28h8V72h12v-8h8v8h10V62h16v63z" fill="#14213A"/>' +
+        '<path d="M0 125V82h12V68h10v14h8V56h16v28h8V72h12v-8h8v8h10V62h16v63z" fill="#4A3024"/>' +
         '<g fill="#E8C98F" opacity=".85"><rect x="34" y="61" width="3" height="4"/><rect x="40" y="61" width="3" height="4"/><rect x="34" y="70" width="3" height="4"/><rect x="40" y="78" width="3" height="4"/>' +
         '<rect x="15" y="73" width="3" height="4"/><rect x="88" y="68" width="3" height="4"/><rect x="88" y="77" width="3" height="4"/><rect x="58" y="77" width="3" height="4"/><rect x="72" y="70" width="3" height="4"/></g>' +
-        '<path d="M0 108h100v17H0z" fill="#0F1A2C"/><path d="M8 116h14M40 116h20M74 116h16" stroke="#E8C98F" stroke-width="1" opacity=".5"/></svg>';
+        '<path d="M0 108h100v17H0z" fill="#3E2A20"/><path d="M8 116h14M40 116h20M74 116h16" stroke="#E8C98F" stroke-width="1" opacity=".5"/></svg>';
     },
     cafe: function () {
       return '<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="125" fill="#C39A71"/>' +
@@ -247,8 +247,8 @@
     humor: function () {
       return '<svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="100" height="125" fill="#E3BE86"/>' +
         '<circle cx="50" cy="58" r="28" fill="#FFF6E6"/>' +
-        '<path d="M37 53q4-6 9 0M54 53q4-6 9 0" fill="none" stroke="#1B2A41" stroke-width="2.6" stroke-linecap="round"/>' +
-        '<path d="M37 63c4 12 22 12 26 0z" fill="#1B2A41"/>' +
+        '<path d="M37 53q4-6 9 0M54 53q4-6 9 0" fill="none" stroke="#6F4A37" stroke-width="2.6" stroke-linecap="round"/>' +
+        '<path d="M37 63c4 12 22 12 26 0z" fill="#6F4A37"/>' +
         '<text x="50" y="106" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="17" fill="#7A5236">haha!</text></svg>';
     }
   };
@@ -262,7 +262,7 @@
       var pic = p.img
         ? (/\.(mp4|webm|mov)$/i.test(p.img)
           ? '<video src="' + esc(p.img) + '" muted loop autoplay playsinline></video>'
-          : '<img src="' + esc(p.img) + '" alt="' + esc(p.legenda) + '" loading="lazy" draggable="false">')
+          : '<img class="pic-foto" src="' + esc(p.img) + '" alt="' + esc(p.legenda) + '" loading="lazy" draggable="false"' + (p.foco ? ' style="object-position:' + esc(p.foco) + '"' : '') + '>')
         : cena('cena-' + i);
       var tag = p.link ? 'a' : 'div';
       var attrs = p.link ? ' href="' + esc(p.link) + '" target="_blank" rel="noopener"' : '';
