@@ -44,6 +44,7 @@
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#marcas">Marcas</a></li>
       <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#stories">Stories</a></li>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#feedbacks">Feedbacks</a></li>
       <li><a href="#cupons">Cupons</a></li>
@@ -63,6 +64,7 @@
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#marcas">Marcas</a></li>
     <li><a href="#videos">Vídeos</a></li>
+    <li><a href="#stories">Stories</a></li>
     <li><a href="#servicos">Serviços</a></li>
     <li><a href="#feedbacks">Feedbacks</a></li>
     <li><a href="#cupons">Cupons</a></li>
@@ -202,7 +204,7 @@
 
       <ul class="stickers" id="stickers" aria-label="Marcas com quem já trabalhei"></ul>
 
-      <p class="brand-more reveal">Além delas, já criei conteúdo para diversos <em>negócios locais</em> e marcas parceiras.</p>
+      <p class="brand-more reveal">Além delas, já criei conteúdo para <em>negócios locais</em> e outras marcas parceiras.</p>
       <p class="platforms reveal">Já fui selecionada para campanhas pelas plataformas <b>Creators Ads</b> e <b>MIS</b>, além de parcerias por contato direto.</p>
     </div>
   </section>
@@ -219,13 +221,30 @@
         <div class="filters" role="group" aria-label="Filtrar vídeos">
           <button type="button" class="filter" data-filter="todos" aria-pressed="true">Todos</button>
           <button type="button" class="filter" data-filter="ugc" aria-pressed="false">UGC</button>
-          <button type="button" class="filter" data-filter="experiencias" aria-pressed="false">Experiências</button>
-          <button type="button" class="filter" data-filter="produtos" aria-pressed="false">Produtos</button>
-          <button type="button" class="filter" data-filter="lifestyle" aria-pressed="false">Lifestyle e humor</button>
+          <button type="button" class="filter" data-filter="experiencias" aria-pressed="false">Experiência local</button>
+          <button type="button" class="filter" data-filter="publi" aria-pressed="false">Publi</button>
         </div>
       </header>
       <div class="video-grid" id="video-grid"></div>
     </div>
+  </section>
+
+  <!-- ============ STORIES ============ -->
+  <section class="stories" id="stories">
+    <div class="wrap">
+      <header class="sec-head split reveal">
+        <div>
+          <span class="eyebrow">Stories</span>
+          <h2 class="title">Stories <span class="script">de divulgação</span></h2>
+          <p class="lead">Divulgação para negócios locais e marcas parceiras: sequências de stories com link, cupom e chamada para ação. Toque para assistir.</p>
+        </div>
+        <div class="car-btns">
+          <button type="button" class="car-btn" data-dir="-1" aria-label="Stories anteriores"><svg><use href="#i-arrow-left"/></svg></button>
+          <button type="button" class="car-btn" data-dir="1" aria-label="Próximos stories"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </header>
+    </div>
+    <div class="story-row" id="story-row" aria-label="Stories feitos para marcas"></div>
   </section>
 
   <!-- ============ SERVIÇOS ============ -->
@@ -423,6 +442,18 @@
   <div class="modal-box" role="dialog" aria-modal="true" aria-label="Visualização">
     <button class="modal-close" type="button" aria-label="Fechar"><svg><use href="#i-close"/></svg></button>
     <div class="modal-body"></div>
+  </div>
+</div>
+
+<!-- Visualizador de stories em tela cheia -->
+<div class="story-viewer" hidden>
+  <div class="sv-box" role="dialog" aria-modal="true" aria-label="Stories">
+    <div class="sv-bars"></div>
+    <div class="sv-head"><span class="st-avatar sv-avatar"></span><b class="sv-name"></b><small class="sv-title"></small>
+      <button class="sv-close" type="button" aria-label="Fechar"><svg><use href="#i-close"/></svg></button></div>
+    <div class="sv-media"></div>
+    <button class="sv-prev" type="button" aria-label="Story anterior"></button>
+    <button class="sv-next" type="button" aria-label="Próximo story"></button>
   </div>
 </div>
 

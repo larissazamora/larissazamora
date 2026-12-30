@@ -119,7 +119,7 @@
         'aria-label="Assistir: ' + esc(v.marca) + ', ' + esc(v.titulo) + '">' +
         '<span class="vc-media">' + media +
         '<span class="vc-tag">' + esc(v.tipo) + '</span>' +
-        '<span class="vc-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>' +
+        '<span class="vc-play" aria-hidden="true"' + (v.posicaoPlay ? ' style="top:' + esc(v.posicaoPlay) + '"' : '') + '><svg><use href="#i-play"/></svg></span>' +
         '<span class="vc-info"><b>' + esc(v.marca) + '</b><small>' + esc(v.titulo) + '</small></span>' +
         '</span></button>';
     }).join('');
@@ -274,7 +274,7 @@
     }).join('');
 
     // setas
-    $$('.car-btn').forEach(function (b) {
+    $$('#lifestyle .car-btn').forEach(function (b) {
       b.addEventListener('click', function () {
         var card = $('.polaroid', box);
         var step = card ? card.getBoundingClientRect().width + 28 : 300;
@@ -304,6 +304,122 @@
     }, true);
   }
 
+  /* ---------- Stories ---------- */
+  var isVideo = function (src) { return /\.(mp4|webm|mov)(#|$)/i.test(src); };
+  var inicial = function (nome) { return esc(String(nome || '?').trim().charAt(0)); };
+
+  function renderStories() {
+    var row = $('#story-row');
+    if (!row) return;
+    row.innerHTML = list('stories').map(function (st, i) {
+      var n = (st.itens || []).length || 1;
+      var bars = '';
+      for (var k = 0; k < n; k++) bars += '<i></i>';
+      return '<button type="button" class="story-card reveal" data-i="' + i + '" style="--d:' + (i * 70) + 'ms" aria-label="Assistir stories: ' + esc(st.marca) + '">' +
+        '<span class="st-media">' +
+        (st.capa ? '<img src="' + esc(st.capa) + '" alt="" loading="lazy" draggable="false">' : '') +
+        '<span class="st-bars">' + bars + '</span>' +
+        '<span class="st-head"><span class="st-avatar">' + (st.logo ? '<img src="' + esc(st.logo) + '" alt="">' : inicial(st.marca)) + '</span><b>' + esc(st.marca) + '</b></span>' +
+        '<span class="vc-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>' +
+        '<span class="st-info"><span class="vc-tag">' + esc(st.tipo || '') + '</span><small>' + esc(st.titulo || '') + '</small></span>' +
+        '</span></button>';
+    }).join('');
+
+    row.addEventListener('click', function (e) {
+      var c = e.target.closest('.story-card');
+      if (c) abrirStory(Number(c.dataset.i), 0);
+    });
+    $$('#stories .car-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var card = $('.story-card', row);
+        var step = card ? (card.getBoundingClientRect().width + 18) * 2 : 360;
+        row.scrollBy({ left: step * Number(b.dataset.dir), behavior: reduced ? 'auto' : 'smooth' });
+      });
+    });
+  }
+
+  // visualizador em tela cheia (passa sozinho, como no Instagram)
+  var sv = $('.story-viewer');
+  var svState = null;
+  var svFocus = null;
+  function abrirStory(i, j) {
+    var st = list('stories')[i];
+    if (!st || !(st.itens || []).length) { toast('Esse story chega em breve por aqui ✨'); return; }
+    pararStory();
+    svState = { i: i, j: j, raf: 0, timer: 0 };
+    $('.sv-name', sv).textContent = st.marca || '';
+    $('.sv-title', sv).textContent = st.titulo || '';
+    $('.sv-avatar', sv).innerHTML = st.logo ? '<img src="' + esc(st.logo) + '" alt="">' : inicial(st.marca);
+    $('.sv-bars', sv).innerHTML = st.itens.map(function (_, k) {
+      return '<i><b style="width:' + (k < j ? 100 : 0) + '%"></b></i>';
+    }).join('');
+    var src = st.itens[j];
+    var media = $('.sv-media', sv);
+    var bar = $$('.sv-bars b', sv)[j];
+    if (sv.hidden) { svFocus = document.activeElement; sv.hidden = false; document.body.style.overflow = 'hidden'; $('.sv-close', sv).focus(); }
+    if (isVideo(src)) {
+      media.innerHTML = '<video src="' + esc(src) + '" autoplay playsinline></video>';
+      var v = $('video', media);
+      var p = v.play(); if (p && p.catch) p.catch(function () { v.muted = true; v.play().catch(function () {}); });
+      (function tick() {
+        if (!svState) return;
+        if (v.duration) bar.style.width = Math.min(100, v.currentTime / v.duration * 100) + '%';
+        svState.raf = requestAnimationFrame(tick);
+      })();
+      v.addEventListener('ended', proximoStory);
+    } else {
+      media.innerHTML = '<img src="' + esc(src) + '" alt="">';
+      var t0 = performance.now(), dur = 5000;
+      (function tick(t) {
+        if (!svState) return;
+        var pr = Math.min(1, ((t || performance.now()) - t0) / dur);
+        bar.style.width = pr * 100 + '%';
+        if (pr < 1) svState.raf = requestAnimationFrame(tick);
+      })();
+      svState.timer = setTimeout(proximoStory, dur);
+    }
+  }
+  function pararStory() {
+    if (!svState) return;
+    cancelAnimationFrame(svState.raf);
+    clearTimeout(svState.timer);
+    var v = $('.sv-media video', sv); if (v) v.pause();
+    svState = null;
+  }
+  function proximoStory() {
+    if (!svState) return;
+    var i = svState.i, j = svState.j, st = list('stories')[i];
+    if (j + 1 < st.itens.length) abrirStory(i, j + 1);
+    else if (i + 1 < list('stories').length) abrirStory(i + 1, 0);
+    else fecharStory();
+  }
+  function anteriorStory() {
+    if (!svState) return;
+    var i = svState.i, j = svState.j;
+    if (j > 0) abrirStory(i, j - 1);
+    else if (i > 0) abrirStory(i - 1, list('stories')[i - 1].itens.length - 1);
+    else abrirStory(i, 0);
+  }
+  function fecharStory() {
+    pararStory();
+    sv.hidden = true;
+    $('.sv-media', sv).innerHTML = '';
+    document.body.style.overflow = '';
+    if (svFocus) svFocus.focus();
+  }
+  if (sv) {
+    $('.sv-close', sv).addEventListener('click', fecharStory);
+    $('.sv-next', sv).addEventListener('click', proximoStory);
+    $('.sv-prev', sv).addEventListener('click', anteriorStory);
+    sv.addEventListener('click', function (e) { if (e.target === sv) fecharStory(); });
+    document.addEventListener('keydown', function (e) {
+      if (sv.hidden) return;
+      if (e.key === 'Escape') fecharStory();
+      if (e.key === 'ArrowRight') proximoStory();
+      if (e.key === 'ArrowLeft') anteriorStory();
+    });
+  }
+
   /* ---------- Esconde seções vazias ---------- */
   function hideIfEmpty(key, id) {
     if (list(key).length) return;
@@ -317,10 +433,12 @@
   renderPrints();
   renderCupons();
   renderLifestyle();
+  renderStories();
   hideIfEmpty('videos', 'videos');
   hideIfEmpty('feedbacks', 'feedbacks');
   hideIfEmpty('cupons', 'cupons');
   hideIfEmpty('lifestyle', 'lifestyle');
+  hideIfEmpty('stories', 'stories');
 
   /* ---------- Aviso (toast) ---------- */
   var toastEl = $('.toast');
