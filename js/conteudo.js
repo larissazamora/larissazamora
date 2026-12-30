@@ -71,6 +71,7 @@ window.CONTEUDO = {
     { marca: 'Zero Pizza / Pizzaria Artesanal', titulo: 'Gastronomia',     tipo: 'Experiência local',    categoria: 'experiencias', src: 'videos/zero-pizza.mp4', capa: 'videos/zero-pizza.jpg', link: '' },
     { marca: 'Flow Fisioterapia e Pilates', titulo: 'Rotina e bem-estar', tipo: 'Experiência local',   categoria: 'experiencias',    src: 'videos/flow-pilates.mp4', capa: 'videos/flow-pilates.jpg', link: '' },
     { marca: 'Plataforma Creators Ads', titulo: 'Divulgação da plataforma', tipo: 'Publi', categoria: 'publi',          src: 'videos/creators-ads.mp4', capa: 'videos/creators-ads.jpg', link: '' },
+    { marca: 'Zero Pizza / Pizzaria Artesanal', titulo: 'Entrevista com o proprietário', tipo: 'Experiência local', categoria: 'experiencias', src: 'videos/zero-pizza-entrevista.mp4', capa: 'videos/zero-pizza-entrevista.jpg', link: '' },
   ],
 
   /* ---------- Stories ----------
@@ -87,7 +88,8 @@ window.CONTEUDO = {
      img: print salvo na pasta prints/. Ex.: 'prints/feedback-otica.jpg'
   */
   feedbacks: [
-    { marca: 'Óticas Prevent', img: 'prints/oticas-prevent-1.jpg' },
+    { marca: 'Óticas Prevent', img: 'prints/oticas-prevent-2.jpg' },
+    { marca: 'Lurya Imports',  img: 'prints/lurya-imports-1.jpg' },
     { marca: 'Zero Pizza',     img: 'prints/zero-pizza-1.jpg' },
   ],
 

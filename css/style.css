@@ -922,6 +922,12 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 .sv-prev, .sv-next { position: absolute; z-index: 2; top: 70px; bottom: 0; width: 38%; border: 0; background: transparent; }
 .sv-prev { left: 0; } .sv-next { right: 0; width: 62%; }
 
+/* feedbacks: palavrinha cursiva em cima do título e prints sem fita por cima */
+.fb-kicker { display: block; font-family: var(--f-script); font-size: clamp(2rem, 4.5vw, 2.8rem); line-height: 1; color: var(--caramel); }
+.fb-title { margin-top: .1em; }
+.print-inner::before { display: none; }
+.print { padding-top: 0; }
+
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
