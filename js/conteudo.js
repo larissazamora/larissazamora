@@ -90,7 +90,7 @@ window.CONTEUDO = {
   feedbacks: [
     { marca: 'Óticas Prevent', img: 'prints/oticas-prevent-2.jpg' },
     { marca: 'Lurya Imports',  img: 'prints/lurya-imports-1.jpg' },
-    { marca: 'Zero Pizza',     img: 'prints/zero-pizza-1.jpg' },
+    // { marca: 'Zero Pizza',     img: 'prints/zero-pizza-1.jpg' },  // aguardando print novo
   ],
 
   /* ---------- Cupons ----------
