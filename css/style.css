@@ -928,6 +928,11 @@ section { position: relative; padding-block: clamp(72px, 10vw, 128px); }
 .print-inner::before { display: none; }
 .print { padding-top: 0; }
 
+/* serviços: 7 cards, última linha centralizada */
+.service-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.service-grid > .service { flex: 0 1 calc(50% - 6px); }
+@media (min-width: 900px) { .service-grid > .service { flex-basis: calc(25% - 12px); } }
+
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
